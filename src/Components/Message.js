@@ -1,4 +1,3 @@
-import style from "./style.css"
 import c1 from "../Assets/Images/c1.jpg"
 import c2 from "../Assets/Images/c2.jpg"
 import c3 from "../Assets/Images/c3.jpg"
