@@ -1,3 +1,4 @@
+import style from "./style.css"
 import c1 from "../Assets/Images/c1.jpg"
 import c2 from "../Assets/Images/c2.jpg"
 import c3 from "../Assets/Images/c3.jpg"
@@ -5,8 +6,6 @@ import c4 from "../Assets/Images/c4.jpg"
 import c5 from "../Assets/Images/c5.jpg"
 import c6 from "../Assets/Images/c6.jpg"
 import c7 from "../Assets/Images/c7.jpg"
-import c8 from "../Assets/Images/c8.jpg"
-import c9 from "../Assets/Images/c9.jpg"
 import c10 from "../Assets/Images/c10.jpg"
 
 function Message() {
@@ -66,7 +65,7 @@ function Message() {
         <div className="parentContainer">
 
             <div className="container">
-                
+
                 <div className="search">
                     <input type="text" placeholder="Search..." />
                     <i className="fa-solid fa-magnifying-glass" style={{ color: "rgb(0,0,0)" }}></i>

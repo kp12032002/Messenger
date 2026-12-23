@@ -1,4 +1,3 @@
-import style from "./style.css"
 import Message from "./Components/Message";
 
 function App() {
